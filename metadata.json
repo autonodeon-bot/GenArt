@@ -1,0 +1,5 @@
+{
+  "name": "GenArt AI Mini App",
+  "description": "Telegram Mini App для генерации изображений с помощью ИИ. Пользователи тратят токены на создание артов.",
+  "requestFramePermissions": []
+}
